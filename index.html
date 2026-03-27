@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Company Planning Partners — specialist tax efficiency consultancy for UK company directors. Legally reduce your tax bill with tailored corporate planning strategies.">
+  <title>Company Planning Partners | Tax Efficiency for UK Company Directors</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Company Planning Partners — home">
+        <img src="assets/logo.png" alt="Company Planning Partners logo">
+        <span class="nav-logo-text">
+          <span class="nav-logo-name">Company Planning Partners</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" role="navigation" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">How it Works</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#qualify" class="nav-link">Qualify</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-gold btn-sm" data-modal="modal-qualify">Free Review</button>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#process" class="mobile-link">How it Works</a>
+        <a href="#results" class="mobile-link">Results</a>
+        <a href="#qualify" class="mobile-link">Qualify</a>
+        <button class="btn btn-gold mobile-cta" data-modal="modal-qualify">Check if you qualify</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <!-- Animated background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          UK Tax Efficiency Specialists
+        </div>
+
+        <h1 class="hero-heading">
+          Stop Overpaying
+          <em class="hero-heading-italic">Tax</em>
+          as a Company Director
+        </h1>
+
+        <p class="hero-sub">
+          With the right company planning strategies, many directors can legally reduce
+          up to <strong>two-thirds</strong> of the tax they currently pay.
+        </p>
+
+        <p class="hero-qualifier">
+          Our planning strategies are typically most suitable for owner-managed companies
+          generating <strong>£80,000+</strong> in annual profit.
+        </p>
+
+        <div class="hero-ctas">
+          <button class="btn btn-gold btn-lg" data-modal="modal-qualify">Check if you qualify</button>
+          <a href="#process" class="btn btn-ghost btn-lg">
+            How it works
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3l5 5-5 5M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <p class="hero-disclaimer">Results depend on personal circumstances and current company structure.</p>
+      </div>
+
+      <!-- Floating stat cards -->
+      <div class="hero-stats" aria-label="Example client results">
+        <div class="stat-card stat-card-1" data-float="1">
+          <div class="stat-card-value">£62,000</div>
+          <div class="stat-card-label">Annual tax reduction</div>
+          <div class="stat-card-context">Consulting director, £350k profit</div>
+        </div>
+        <div class="stat-card stat-card-2" data-float="2">
+          <div class="stat-card-value">40%</div>
+          <div class="stat-card-label">Tax exposure reduced</div>
+          <div class="stat-card-context">IT contractor, £210k income</div>
+        </div>
+        <div class="stat-card stat-card-3" data-float="3">
+          <div class="stat-card-value">£118,000</div>
+          <div class="stat-card-label">Saved over two years</div>
+          <div class="stat-card-context">Construction director, £520k profit</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       METRICS BAR
+  ============================================================ -->
+  <section class="metrics-bar" aria-label="Key metrics">
+    <div class="metrics-container">
+      <div class="metric" data-animate="true">
+        <div class="metric-value">
+          <span class="metric-prefix">£</span><span class="metric-number" data-target="62" data-suffix="k+">0</span>
+        </div>
+        <div class="metric-label">Average annual saving</div>
+      </div>
+      <div class="metric-divider" aria-hidden="true"></div>
+      <div class="metric" data-animate="true">
+        <div class="metric-value">
+          <span class="metric-number metric-fraction">2/3</span>
+        </div>
+        <div class="metric-label">Of tax bill potentially reducible</div>
+      </div>
+      <div class="metric-divider" aria-hidden="true"></div>
+      <div class="metric" data-animate="true">
+        <div class="metric-value">
+          <span class="metric-prefix">£</span><span class="metric-number" data-target="80" data-suffix="k+">0</span>
+        </div>
+        <div class="metric-label">Annual profit threshold</div>
+      </div>
+      <div class="metric-divider" aria-hidden="true"></div>
+      <div class="metric" data-animate="true">
+        <div class="metric-value">
+          <span class="metric-number" data-target="100" data-suffix="%">0</span>
+        </div>
+        <div class="metric-label">Legally compliant strategies</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+  ============================================================ -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <div class="section-container">
+      <div class="section-header animate-up">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-heading" id="services-heading">
+          Comprehensive corporate planning
+          <em>for directors who demand more</em>
+        </h2>
+        <p class="section-sub">
+          From initial incorporation through to sophisticated tax efficiency strategies,
+          we provide a complete advisory service tailored to owner-managed businesses.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Card 1: Incorporation -->
+        <article class="service-card animate-up" data-delay="100">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="3" y="6" width="22" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M9 6V4a1 1 0 011-1h8a1 1 0 011 1v2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M9 13h10M9 17h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Limited Company Set Up</h3>
+          <p class="service-card-text">
+            Should you need a limited company, our specialist team will handle the full incorporation
+            of your limited company, making the process simple and efficient. From registration to
+            compliance, we manage everything — all you need to do is choose your company name.
+          </p>
+          <div class="service-card-tags">
+            <span class="tag">Incorporation</span>
+            <span class="tag">Compliance</span>
+            <span class="tag">HMRC Registration</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Accounting -->
+        <article class="service-card animate-up" data-delay="200">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 3L3 8v12l11 5 11-5V8L14 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M3 8l11 5m0 0l11-5m-11 5v12" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Accounting Services</h3>
+          <p class="service-card-text">
+            Once your company is established, our expert accounting team can manage both your company
+            and personal accounts, giving you complete peace of mind. We ensure all filings and
+            submissions are completed on time, keeping your business fully compliant with HMRC and
+            Companies House while helping you stay financially organised and efficient.
+          </p>
+          <div class="service-card-tags">
+            <span class="tag">Annual Accounts</span>
+            <span class="tag">Tax Returns</span>
+            <span class="tag">Payroll</span>
+          </div>
+        </article>
+
+        <!-- Card 3: Tax Efficiency (Featured) -->
+        <article class="service-card service-card--featured animate-up" data-delay="300">
+          <div class="service-card-featured-label">Core Service</div>
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 18l8-8M10.5 10.5h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Tax Efficiency</h3>
+          <p class="service-card-text">
+            For many limited company directors, the traditional approach of taking a small salary and
+            dividends has historically been an effective way to extract profits. However, with
+            increasing corporation tax rates, higher dividend taxation, and evolving HMRC regulations,
+            achieving optimal tax efficiency now requires more strategic planning. Our specialist tax
+            advisors work closely with company directors and business owners to develop tailored tax
+            strategies that go beyond standard accounting.
+          </p>
+          <div class="service-card-tags">
+            <span class="tag">Remuneration</span>
+            <span class="tag">Profit Extraction</span>
+            <span class="tag">Pension Strategy</span>
+          </div>
+        </article>
+
+        <!-- Card 4: Ongoing Support -->
+        <article class="service-card animate-up" data-delay="400">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M5 24c0-4.418 4.03-8 9-8s9 3.582 9 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M19 16l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Ongoing Support</h3>
+          <p class="service-card-text">
+            All clients are provided with a dedicated Account Manager who will be available to assist
+            with ongoing support, answer questions, and provide guidance throughout your relationship
+            with us. Your dedicated manager ensures continuity and keeps your planning strategies
+            current as your circumstances evolve.
+          </p>
+          <div class="service-card-tags">
+            <span class="tag">Dedicated Manager</span>
+            <span class="tag">Advisory</span>
+            <span class="tag">Ongoing Review</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOW IT WORKS / PROCESS
+  ============================================================ -->
+  <section class="process" id="process" aria-labelledby="process-heading">
+    <div class="section-container">
+      <div class="section-header animate-up">
+        <div class="section-label section-label--light">The Process</div>
+        <h2 class="section-heading section-heading--light" id="process-heading">
+          How we work
+          <em>with you</em>
+        </h2>
+        <p class="section-sub section-sub--light">
+          A simple process to see whether you could legally reduce the tax you pay.
+        </p>
+      </div>
+
+      <div class="process-timeline" role="list">
+
+        <div class="process-step animate-up" data-delay="100" role="listitem">
+          <div class="process-step-number" aria-hidden="true">01</div>
+          <div class="process-step-content">
+            <h3 class="process-step-title">Initial Review</h3>
+            <p class="process-step-text">
+              We begin by carrying out an initial review of your current company structure and financial
+              arrangements. During this stage, we identify areas where improvements can be made and where
+              our services may help increase your tax efficiency. Following this review, we provide a
+              detailed analysis along with potential solutions, including illustrative figures to demonstrate
+              the potential benefits. You will also receive a clear quotation outlining the services
+              recommended and the associated costs.
+            </p>
+          </div>
+          <div class="process-step-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="process-step animate-up" data-delay="200" role="listitem">
+          <div class="process-step-number" aria-hidden="true">02</div>
+          <div class="process-step-content">
+            <h3 class="process-step-title">Tax Savings Discussion</h3>
+            <p class="process-step-text">
+              If appropriate, we will guide you through the potential tax planning opportunities available
+              based on your current circumstances. During this discussion, we explain the strategies that
+              could be implemented and outline the potential tax savings using illustrative figures, giving
+              you a clear understanding of the possible benefits before any decisions are made.
+            </p>
+          </div>
+          <div class="process-step-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="process-step animate-up" data-delay="300" role="listitem">
+          <div class="process-step-number" aria-hidden="true">03</div>
+          <div class="process-step-content">
+            <h3 class="process-step-title">Accounting Review</h3>
+            <p class="process-step-text">
+              We can review your current accounting arrangements to ensure your accountant is working
+              effectively for you and supporting your tax efficiency goals. If you are happy with your
+              existing accountant, you are welcome to continue working with them. Our tax planning services
+              can operate alongside your current accountant.
+            </p>
+          </div>
+          <div class="process-step-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="process-step animate-up" data-delay="400" role="listitem">
+          <div class="process-step-number" aria-hidden="true">04</div>
+          <div class="process-step-content">
+            <h3 class="process-step-title">Implementation and Support</h3>
+            <p class="process-step-text">
+              Getting started is simple and straightforward. Once you decide to proceed, our team will
+              guide you through the implementation of the agreed strategies and ensure everything is
+              structured correctly from the outset.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESULTS / SOCIAL PROOF
+  ============================================================ -->
+  <section class="results" id="results" aria-labelledby="results-heading">
+    <div class="section-container">
+      <div class="section-header animate-up">
+        <div class="section-label">Client Results</div>
+        <h2 class="section-heading" id="results-heading">
+          Real outcomes for
+          <em>UK company directors</em>
+        </h2>
+        <p class="section-sub">
+          Illustrative examples based on the types of results our planning strategies can achieve.
+          Individual outcomes depend on personal circumstances.
+        </p>
+      </div>
+
+      <div class="results-grid">
+
+        <!-- Result 1: Consulting -->
+        <article class="result-card animate-up" data-delay="100">
+          <div class="result-card-sector">Consulting</div>
+          <div class="result-card-value">£62,000</div>
+          <div class="result-card-metric">Annual tax reduction</div>
+          <p class="result-card-text">
+            Director of a consulting business generating £350k annual profit. Restructured income
+            and pension strategy resulting in a significant reduction to annual tax liability.
+          </p>
+          <div class="result-card-tags">
+            <span class="tag">Income Restructuring</span>
+            <span class="tag">Pension Strategy</span>
+          </div>
+        </article>
+
+        <!-- Result 2: Construction (Featured) -->
+        <article class="result-card result-card--featured animate-up" data-delay="200">
+          <div class="result-card-sector">Construction</div>
+          <div class="result-card-value">£118,000</div>
+          <div class="result-card-metric">Saved over two years</div>
+          <p class="result-card-text">
+            Owner-director of a construction company generating £520k annual profit. Implemented
+            corporate structuring and profit extraction planning over a two-year period.
+          </p>
+          <div class="result-card-tags">
+            <span class="tag">Corporate Structuring</span>
+            <span class="tag">Profit Extraction</span>
+          </div>
+        </article>
+
+        <!-- Result 3: IT Contracting -->
+        <article class="result-card animate-up" data-delay="300">
+          <div class="result-card-sector">IT Contracting</div>
+          <div class="result-card-value">40%</div>
+          <div class="result-card-metric">Tax exposure reduced</div>
+          <p class="result-card-text">
+            IT contractor generating £210k annual income. Optimised salary and dividend structure
+            with expenses planning, reducing overall tax exposure significantly.
+          </p>
+          <div class="result-card-tags">
+            <span class="tag">Salary/Dividend Split</span>
+            <span class="tag">Expenses Planning</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Proof points -->
+      <div class="proof-points animate-up" data-delay="400">
+        <div class="proof-point">
+          <svg class="proof-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Helping UK company directors optimise their tax structures</span>
+        </div>
+        <div class="proof-point">
+          <svg class="proof-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Planning strategies for companies generating £80k+ in annual profit</span>
+        </div>
+        <div class="proof-point">
+          <svg class="proof-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6 10l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>All strategies fully compliant with current UK tax legislation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       QUALIFY CTA
+  ============================================================ -->
+  <section class="qualify" id="qualify" aria-labelledby="qualify-heading">
+    <div class="qualify-bg" aria-hidden="true">
+      <div class="qualify-orb qualify-orb-1"></div>
+      <div class="qualify-orb qualify-orb-2"></div>
+    </div>
+    <div class="section-container qualify-container">
+      <div class="qualify-content animate-up">
+        <div class="section-label section-label--light">Are You Eligible?</div>
+        <h2 class="section-heading section-heading--light" id="qualify-heading">
+          Do you qualify for a
+          <em>strategic review?</em>
+        </h2>
+        <p class="section-sub section-sub--light qualify-sub">
+          Our planning strategies are designed for owner-managed companies generating £80,000 or more
+          in annual profit. If that describes your business, there may be a significant opportunity to
+          reduce what you currently pay in tax.
+        </p>
+
+        <ul class="qualify-criteria" aria-label="Eligibility criteria">
+          <li class="qualify-criterion">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 11l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>UK limited company director</span>
+          </li>
+          <li class="qualify-criterion">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 11l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>£80,000+ in annual company profit</span>
+          </li>
+          <li class="qualify-criterion">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 11l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Open to reviewing your current tax arrangements</span>
+          </li>
+        </ul>
+
+        <div class="qualify-ctas">
+          <button class="btn btn-gold btn-lg" data-modal="modal-qualify">Check if you qualify</button>
+          <button class="btn btn-ghost-light btn-lg" data-modal="modal-contact">Speak to our team</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo" aria-label="Company Planning Partners — home">
+            <img src="assets/logo.png" alt="Company Planning Partners logo" width="56" height="56">
+          </a>
+          <div class="footer-brand-text">
+            <div class="footer-company-name">Company Planning Partners Ltd</div>
+            <p class="footer-tagline">
+              Corporate planning and consulting services for UK company directors.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 4a1 1 0 011-1h10a1 1 0 011 1v8a1 1 0 01-1 1H3a1 1 0 01-1-1V4z" stroke="currentColor" stroke-width="1.25"/>
+              <path d="M2 4l6 5 6-5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+            </svg>
+            <a href="mailto:info@cpppartners.co.uk">info@cpppartners.co.uk</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.25"/>
+              <path d="M8 4v4l2.5 2.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+            </svg>
+            <a href="https://www.cpppartners.co.uk">www.cpppartners.co.uk</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          Company Planning Partners Ltd provides corporate planning and consulting services and does not
+          provide regulated financial advice. Clients should seek independent legal, tax or financial
+          advice where appropriate. All planning strategies are implemented in accordance with current
+          UK tax legislation and individual client circumstances.
+        </p>
+        <p class="footer-copyright">
+          &copy; Company Planning Partners Ltd. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODAL: Qualify
+  ============================================================ -->
+  <div class="modal-overlay" id="modal-qualify" role="dialog" aria-modal="true" aria-labelledby="modal-qualify-title" aria-hidden="true">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close modal" data-modal-close="modal-qualify">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-content" id="modal-qualify-form-state">
+        <div class="modal-header">
+          <div class="modal-badge">Free Strategic Review</div>
+          <h2 class="modal-title" id="modal-qualify-title">Check if you qualify</h2>
+          <p class="modal-sub">No obligation. No pushy sales calls. We will review your details and respond within one working day.</p>
+        </div>
+
+        <form class="modal-form" id="form-qualify" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="qualify-first-name">First name</label>
+              <input class="form-input" type="text" id="qualify-first-name" name="first_name" required autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="qualify-last-name">Last name</label>
+              <input class="form-input" type="text" id="qualify-last-name" name="last_name" required autocomplete="family-name">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="qualify-email">Email address</label>
+            <input class="form-input" type="email" id="qualify-email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="qualify-company">Company name</label>
+            <input class="form-input" type="text" id="qualify-company" name="company" required autocomplete="organization">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="qualify-profit">Approximate annual company profit</label>
+            <div class="form-select-wrap">
+              <select class="form-input form-select" id="qualify-profit" name="profit" required>
+                <option value="" disabled selected>Select a range</option>
+                <option value="80-150">£80k–£150k</option>
+                <option value="150-300">£150k–£300k</option>
+                <option value="300-500">£300k–£500k</option>
+                <option value="500+">£500k+</option>
+              </select>
+              <svg class="form-select-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="qualify-phone">Phone number <span class="form-optional">(optional)</span></label>
+            <input class="form-input" type="tel" id="qualify-phone" name="phone" autocomplete="tel">
+          </div>
+
+          <div class="form-group form-group--checkbox">
+            <label class="form-checkbox-label">
+              <input class="form-checkbox" type="checkbox" name="consent" required>
+              <span class="form-checkbox-custom" aria-hidden="true"></span>
+              <span>I consent to Company Planning Partners contacting me regarding my enquiry.</span>
+            </label>
+          </div>
+
+          <button class="btn btn-gold btn-lg btn-full" type="submit">
+            <span class="btn-text">Request my free review</span>
+            <span class="btn-loading" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="spinner">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" stroke-dasharray="40" stroke-dashoffset="30"/>
+              </svg>
+            </span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Success state -->
+      <div class="modal-success" id="modal-qualify-success-state" aria-hidden="true">
+        <div class="modal-success-icon" aria-hidden="true">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+            <path d="M14 24l8 8 12-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="modal-success-title">Thank you</h3>
+        <p class="modal-success-text">
+          We have received your request and will review your details shortly.
+          A member of our team will be in touch within one working day.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL: Contact
+  ============================================================ -->
+  <div class="modal-overlay" id="modal-contact" role="dialog" aria-modal="true" aria-labelledby="modal-contact-title" aria-hidden="true">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close modal" data-modal-close="modal-contact">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-content" id="modal-contact-form-state">
+        <div class="modal-header">
+          <div class="modal-badge">Get in Touch</div>
+          <h2 class="modal-title" id="modal-contact-title">Speak to our team</h2>
+          <p class="modal-sub">Send us a message and we will get back to you within one working day.</p>
+        </div>
+
+        <form class="modal-form" id="form-contact" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contact-first-name">First name</label>
+              <input class="form-input" type="text" id="contact-first-name" name="first_name" required autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-last-name">Last name</label>
+              <input class="form-input" type="text" id="contact-last-name" name="last_name" required autocomplete="family-name">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-email">Email address</label>
+            <input class="form-input" type="email" id="contact-email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-phone">Phone number <span class="form-optional">(optional)</span></label>
+            <input class="form-input" type="tel" id="contact-phone" name="phone" autocomplete="tel">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-message">Message</label>
+            <textarea class="form-input form-textarea" id="contact-message" name="message" rows="4" required></textarea>
+          </div>
+
+          <div class="form-group form-group--checkbox">
+            <label class="form-checkbox-label">
+              <input class="form-checkbox" type="checkbox" name="consent" required>
+              <span class="form-checkbox-custom" aria-hidden="true"></span>
+              <span>I consent to Company Planning Partners contacting me regarding my enquiry.</span>
+            </label>
+          </div>
+
+          <button class="btn btn-gold btn-lg btn-full" type="submit">
+            <span class="btn-text">Send message</span>
+            <span class="btn-loading" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="spinner">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" stroke-dasharray="40" stroke-dashoffset="30"/>
+              </svg>
+            </span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Success state -->
+      <div class="modal-success" id="modal-contact-success-state" aria-hidden="true">
+        <div class="modal-success-icon" aria-hidden="true">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+            <path d="M14 24l8 8 12-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="modal-success-title">Message received</h3>
+        <p class="modal-success-text">
+          Thank you for getting in touch. A member of our team will respond to your message within one working day.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
